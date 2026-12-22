@@ -37,6 +37,7 @@
 - [Default Hotkeys](#-default-hotkeys)
 - [Project Layout](#-project-layout)
 - [Build from Source](#️-build-from-source)
+- [Tutorial & Setup Video](#-tutorial--setup-video)
 - [Configuration & Troubleshooting](#-configuration--troubleshooting)
 - [Responsible Use](#-responsible-use)
 - [Credits & Links](#-credits--links)
@@ -373,6 +374,16 @@ If your source tree uses a different executable target name, use the target and 
 
 ---
 
+## 🎬 Tutorial & Setup Video
+
+
+
+https://github.com/user-attachments/assets/d57b069a-1c95-4ef6-8713-2bd193d13904
+
+
+
+---
+
 ## 🧰 Troubleshooting
 
 | Issue | Things to check |
@@ -429,5 +440,3 @@ Third-party engine projects are independent of Lunar External Chess Assist. Thei
 **Made by Sutanu**
 
 </div>
-
-
