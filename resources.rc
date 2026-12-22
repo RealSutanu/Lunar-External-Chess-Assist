@@ -1,0 +1,6 @@
+#include <windows.h>
+
+101 RCDATA "C:\\Windows\\Fonts\\SegUIVar.ttf"
+102 RCDATA "C:\\Windows\\Fonts\\consola.ttf"
+103 RCDATA "C:\\Windows\\Fonts\\segoeuii.ttf"
+104 RCDATA "C:\\Windows\\Fonts\\bahnschrift.ttf"
